@@ -4,5 +4,3 @@ import { PORT } from "./config/env.js";
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
 });
-
-export default app;
